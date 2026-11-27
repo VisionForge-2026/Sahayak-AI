@@ -55,9 +55,9 @@ Bharat Sahayak AI provides a simple platform where users can discover suitable g
 
 👥 Team Members
 
-1. ch.Amrutha maha Lakshmi 
-2. p.Sahithi
-3. p.Neelima Durga venkata lakshmi 
+1. CH.Amrutha Maha Lakshmi 
+2. P.Sahithi
+3. P.Neelima Durga Venkata Lakshmi 
 4. T.Yamini
 
 ⚠️ Disclaimer
